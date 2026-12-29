@@ -1,0 +1,23 @@
+/* Сторінка «Гурт» */
+
+/* Вступ */
+
+.band-intro {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 26rem);
+  gap: 2rem;
+  align-items: end;
+  padding-top: clamp(1.5rem, 4vw, 3.5rem);
+}
+
+.band-intro figure {
+  grid-column: 1 / -1;
+}
+
+.band-intro img {
+  width: 100%;
+  max-height: 80vh;
+  margin-bottom: 0.75rem;
+  object-fit: cover;
+  object-position: 50% 40%;
+}
