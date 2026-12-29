@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Аватар автора">
+  <rect width="400" height="400" fill="#8c8f95"/>
+  <path d="M40 400c0-92 62-138 160-138s160 46 160 138z" fill="#15161a"/>
+  <rect x="166" y="212" width="68" height="78" rx="30" fill="#d9b49c"/>
+  <ellipse cx="200" cy="166" rx="70" ry="84" fill="#e8c6af"/>
+  <path d="M124 168c-8-74 30-112 80-112 52 0 82 40 72 112-8-30-22-50-40-58-30 16-72 14-94 4-10 12-16 30-18 54z" fill="#2a211d"/>
+  <path d="M112 176a88 92 0 0 1 176 0" fill="none" stroke="#a3122c" stroke-width="13"/>
+  <rect x="98" y="158" width="32" height="60" rx="14" fill="#a3122c"/>
+  <rect x="270" y="158" width="32" height="60" rx="14" fill="#a3122c"/>
+  <path d="M164 172q10 8 20 0M216 172q10 8 20 0M178 214q22 14 44 0" fill="none" stroke="#2a211d" stroke-width="5" stroke-linecap="round"/>
+</svg>
