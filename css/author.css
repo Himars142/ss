@@ -45,3 +45,13 @@
   padding-block: 0.85rem;
   border-top: 1px solid var(--fog-deep);
 }
+
+@media (max-width: 48rem) {
+  .author {
+    grid-template-columns: 1fr;
+  }
+
+  .author img {
+    max-width: 16rem;
+  }
+}
