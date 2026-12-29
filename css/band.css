@@ -53,3 +53,48 @@
 .timeline p {
   max-width: 58ch;
 }
+
+/* Склад */
+
+.members {
+  padding-bottom: var(--gap-section);
+}
+
+.member-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 3rem 1.25rem;
+  margin-block: 2.5rem 2rem;
+}
+
+.member-grid article {
+  grid-column: span 2;
+}
+
+.member-grid article:nth-child(-n + 2) {
+  grid-column: span 3;
+}
+
+.member-grid img {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.member-grid h3 {
+  font-size: 1.375rem;
+  font-weight: 700;
+}
+
+.member-grid p {
+  max-width: 48ch;
+}
+
+.member-grid .role {
+  margin-block: 0.25rem 0.75rem;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.member-grid .credit {
+  margin-top: 0.5rem;
+}
