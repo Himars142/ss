@@ -64,3 +64,49 @@
 .hero-text .credit {
   color: var(--ink);
 }
+
+/* Про гурт */
+
+.about {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: 2rem clamp(2rem, 6vw, 6rem);
+  padding-block: var(--gap-section);
+}
+
+.about h2 {
+  grid-column: 1 / -1;
+}
+
+.about-text {
+  display: grid;
+  gap: 1rem;
+  align-content: start;
+  max-width: 62ch;
+}
+
+.passport {
+  width: 100%;
+  border-collapse: collapse;
+  align-self: start;
+}
+
+.passport caption {
+  padding-bottom: 0.75rem;
+  font-weight: 700;
+  text-align: left;
+}
+
+.passport th,
+.passport td {
+  padding: 0.75rem 1rem 0.75rem 0;
+  border-top: 1px solid var(--fog-deep);
+  text-align: left;
+  vertical-align: top;
+}
+
+.passport th {
+  width: 10rem;
+  color: var(--ink-soft);
+  font-weight: 500;
+}
