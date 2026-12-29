@@ -21,3 +21,35 @@
   object-fit: cover;
   object-position: 50% 40%;
 }
+
+/* Історія */
+
+.history {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 2.5rem;
+  padding-block: var(--gap-section);
+}
+
+.history h2 {
+  position: sticky;
+  top: 2rem;
+  align-self: start;
+}
+
+.timeline li {
+  display: grid;
+  grid-template-columns: 8rem 1fr;
+  gap: 1.5rem;
+  padding-block: 1.25rem;
+  border-top: 1px solid var(--fog-deep);
+}
+
+.timeline h3 {
+  font-size: 1.375rem;
+  font-weight: 600;
+}
+
+.timeline p {
+  max-width: 58ch;
+}
