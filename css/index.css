@@ -202,3 +202,35 @@
 .album-year {
   color: var(--ink-soft);
 }
+
+/* Концертні фото */
+
+.live {
+  padding-block: var(--gap-section);
+}
+
+.live h2 {
+  margin-bottom: 1rem;
+}
+
+.live-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 2rem 1.25rem;
+  margin-block: 2.5rem 1.5rem;
+}
+
+.live-grid figure {
+  grid-column: span 2;
+}
+
+.live-grid figure:nth-child(-n + 2) {
+  grid-column: span 3;
+}
+
+.live-grid img {
+  width: 100%;
+  margin-bottom: 0.75rem;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
