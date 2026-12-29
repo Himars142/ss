@@ -98,3 +98,39 @@
 .member-grid .credit {
   margin-top: 0.5rem;
 }
+
+/* Чі Ченг */
+
+.memorial {
+  display: grid;
+  grid-template-columns: minmax(0, 24rem) minmax(0, 34rem);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: center;
+  padding: clamp(3rem, 7vw, 6rem) var(--pad);
+  background: var(--ink);
+  color: var(--fog-light);
+}
+
+.memorial img {
+  width: 100%;
+  filter: grayscale(1);
+}
+
+.memorial div {
+  display: grid;
+  gap: 1rem;
+}
+
+.memorial h2 {
+  font-weight: 200;
+}
+
+.memorial .years {
+  font-family: var(--display);
+  font-weight: 300;
+}
+
+.memorial .credit,
+.memorial a:hover {
+  color: var(--fog-deep);
+}
