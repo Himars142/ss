@@ -134,3 +134,37 @@
 .memorial a:hover {
   color: var(--fog-deep);
 }
+
+/* Колишні учасники */
+
+.former {
+  padding-block: var(--gap-section);
+}
+
+.former table {
+  width: 100%;
+  max-width: 56rem;
+  margin-top: 2rem;
+  border-collapse: collapse;
+}
+
+.former th,
+.former td {
+  padding: 0.85rem 1rem 0.85rem 0;
+  border-bottom: 1px solid var(--fog-deep);
+  text-align: left;
+  vertical-align: top;
+}
+
+.former th {
+  color: var(--ink-soft);
+  font-weight: 500;
+}
+
+.former td:first-child {
+  font-weight: 700;
+}
+
+.former td:last-child {
+  white-space: nowrap;
+}
