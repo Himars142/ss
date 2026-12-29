@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Звук за замковою щілиною">
+  <rect width="400" height="400" fill="#1f3b2c"/>
+  <defs>
+    <clipPath id="keyhole"><path d="M200 70a86 86 0 0 1 46 158.700l34 111.300H120l34-111.300A86 86 0 0 1 200 70z"/></clipPath>
+  </defs>
+  <g clip-path="url(#keyhole)" fill="none" stroke="#1f3b2c" stroke-width="6">
+    <rect width="400" height="400" fill="#dfe8c9" stroke="none"/>
+    <circle cx="200" cy="165" r="20"/>
+    <circle cx="200" cy="165" r="36"/>
+    <circle cx="200" cy="165" r="52"/>
+    <circle cx="200" cy="165" r="68"/>
+    <circle cx="200" cy="165" r="84"/>
+    <circle cx="200" cy="165" r="100"/>
+    <circle cx="200" cy="165" r="116"/>
+    <circle cx="200" cy="165" r="132"/>
+    <circle cx="200" cy="165" r="148"/>
+    <circle cx="200" cy="165" r="164"/>
+    <circle cx="200" cy="165" r="180"/>
+    <circle cx="200" cy="165" r="196"/>
+    <circle cx="200" cy="165" r="212"/>
+    <circle cx="200" cy="165" r="228"/>
+    <circle cx="200" cy="165" r="244"/>
+    <circle cx="200" cy="165" r="260"/>
+    <circle cx="200" cy="165" r="276"/>
+    <circle cx="200" cy="165" r="292"/>
+    <circle cx="200" cy="165" r="308"/>
+    <circle cx="200" cy="165" r="324"/>
+  </g>
+</svg>

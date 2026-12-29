@@ -164,3 +164,41 @@
 .loud h3 {
   font-weight: 800;
 }
+
+/* Альбоми */
+
+.albums {
+  padding-top: var(--gap-section);
+}
+
+.album-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2rem 1.25rem;
+  margin-block: 2.5rem 1.5rem;
+}
+
+.album-grid a {
+  display: block;
+  text-decoration: none;
+}
+
+.album-grid img {
+  width: 100%;
+  margin-bottom: 0.75rem;
+  transition: transform 0.25s ease-out;
+}
+
+.album-grid a:hover img {
+  transform: translateY(-6px);
+}
+
+.album-name {
+  display: block;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.album-year {
+  color: var(--ink-soft);
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Наручний годинник уночі">
+  <rect width="400" height="400" fill="#23364f"/>
+  <path d="M140 0h120l14 90H126zM126 310h148l-14 90H140z" fill="#d9a37e"/>
+  <circle cx="200" cy="200" r="138" fill="#0f1b2b" stroke="#d9a37e" stroke-width="10"/>
+  <g stroke="#f2e6d8" stroke-linecap="round">
+    <line x1="200.0" y1="82.0" x2="200.0" y2="112.0" stroke-width="8"/>
+    <line x1="259.0" y1="97.8" x2="250.0" y2="113.4" stroke-width="4"/>
+    <line x1="302.2" y1="141.0" x2="286.6" y2="150.0" stroke-width="4"/>
+    <line x1="318.0" y1="200.0" x2="288.0" y2="200.0" stroke-width="8"/>
+    <line x1="302.2" y1="259.0" x2="286.6" y2="250.0" stroke-width="4"/>
+    <line x1="259.0" y1="302.2" x2="250.0" y2="286.6" stroke-width="4"/>
+    <line x1="200.0" y1="318.0" x2="200.0" y2="288.0" stroke-width="8"/>
+    <line x1="141.0" y1="302.2" x2="150.0" y2="286.6" stroke-width="4"/>
+    <line x1="97.8" y1="259.0" x2="113.4" y2="250.0" stroke-width="4"/>
+    <line x1="82.0" y1="200.0" x2="112.0" y2="200.0" stroke-width="8"/>
+    <line x1="97.8" y1="141.0" x2="113.4" y2="150.0" stroke-width="4"/>
+    <line x1="141.0" y1="97.8" x2="150.0" y2="113.4" stroke-width="4"/>
+    <line x1="200" y1="200" x2="200" y2="112" stroke-width="7"/>
+    <line x1="200" y1="200" x2="171" y2="149" stroke-width="11"/>
+  </g>
+  <circle cx="200" cy="200" r="10" fill="#d9a37e"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Два діаманти замість очей">
+  <rect width="400" height="400" fill="#101418"/>
+  <g transform="translate(108 200)">
+    <path d="M-78 -18L-44 -62H44L78 -18L0 84z" fill="#e8eef2"/>
+    <path d="M-78 -18H-30L-44 -62zM30 -18H78L44 -62z" fill="#9fb4c2"/>
+    <path d="M-30 -18H30L0 84z" fill="#c4d3dc"/>
+    <path d="M-30 -18L0 -62L30 -18z" fill="#ffffff"/>
+    <path d="M-78 -18H-30L0 84z" fill="#7d95a6"/>
+  </g>
+  <g transform="translate(292 200)">
+    <path d="M-78 -18L-44 -62H44L78 -18L0 84z" fill="#e8eef2"/>
+    <path d="M-78 -18H-30L-44 -62zM30 -18H78L44 -62z" fill="#9fb4c2"/>
+    <path d="M-30 -18H30L0 84z" fill="#c4d3dc"/>
+    <path d="M-30 -18L0 -62L30 -18z" fill="#ffffff"/>
+    <path d="M-78 -18H-30L0 84z" fill="#7d95a6"/>
+  </g>
+</svg>
