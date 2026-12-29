@@ -168,3 +168,25 @@
 .former td:last-child {
   white-space: nowrap;
 }
+
+@media (max-width: 48rem) {
+  .band-intro,
+  .history,
+  .memorial {
+    grid-template-columns: 1fr;
+  }
+
+  .history h2 {
+    position: static;
+  }
+
+  .timeline li {
+    grid-template-columns: 1fr;
+    gap: 0.35rem;
+  }
+
+  .member-grid article,
+  .member-grid article:nth-child(-n + 2) {
+    grid-column: 1 / -1;
+  }
+}
