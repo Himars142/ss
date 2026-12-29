@@ -28,3 +28,20 @@
 .author p {
   max-width: 52ch;
 }
+
+/* Джерела */
+
+.sources {
+  padding-bottom: var(--gap-section);
+}
+
+.sources h2 {
+  margin-bottom: 1.5rem;
+  font-size: clamp(1.5rem, 2.6vw, 2.25rem);
+}
+
+.sources li {
+  max-width: 56rem;
+  padding-block: 0.85rem;
+  border-top: 1px solid var(--fog-deep);
+}
