@@ -1,0 +1,66 @@
+/* Головна сторінка */
+
+/* Перший екран: слово, яке гучнішає з кожною літерою */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.wordmark {
+  position: relative;
+  z-index: 1;
+  padding-inline: var(--pad);
+  /* 5.75em: ширина слова в Unbounded з такими вагами літер */
+  font-size: calc((100vw - 2 * var(--pad)) / 5.75);
+  line-height: 1;
+}
+
+.letters {
+  display: block;
+  white-space: nowrap;
+}
+
+.letters span {
+  animation: swell 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+}
+
+.letters span:nth-of-type(1) { font-weight: 200; }
+.letters span:nth-of-type(2) { font-weight: 300; }
+.letters span:nth-of-type(3) { font-weight: 400; }
+.letters span:nth-of-type(4) { font-weight: 500; }
+.letters span:nth-of-type(5) { font-weight: 600; }
+.letters span:nth-of-type(6) { font-weight: 700; }
+.letters span:nth-of-type(7) { font-weight: 800; }
+.letters span:nth-of-type(8) { font-weight: 900; }
+
+@keyframes swell {
+  from {
+    font-weight: 200;
+  }
+}
+
+.hero-photo {
+  width: 100%;
+  height: clamp(22rem, 78vh, 52rem);
+  margin-top: -5vw;
+  object-fit: cover;
+  object-position: 55% 12%;
+  mix-blend-mode: multiply;
+  filter: brightness(1.12);
+  -webkit-mask-image: linear-gradient(transparent, #000 22%, #000 82%, transparent);
+  mask-image: linear-gradient(transparent, #000 22%, #000 82%, transparent);
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 5rem;
+  left: var(--pad);
+  display: grid;
+  gap: 1.25rem;
+  max-width: 21rem;
+}
+
+.hero-text .credit {
+  color: var(--ink);
+}
