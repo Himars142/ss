@@ -1,7 +1,3 @@
-# Archive for submission, built from the repo
 *.zip
-
-# OS and editor files
 Thumbs.db
 desktop.ini
-.vscode/
