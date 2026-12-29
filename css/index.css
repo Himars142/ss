@@ -1,7 +1,3 @@
-/* Головна сторінка */
-
-/* Перший екран: слово, яке гучнішає з кожною літерою */
-
 .hero {
   position: relative;
   overflow: hidden;
@@ -11,7 +7,6 @@
   position: relative;
   z-index: 1;
   padding-inline: var(--pad);
-  /* 5.75em: ширина слова в Unbounded з такими вагами літер */
   font-size: calc((100vw - 2 * var(--pad)) / 5.75);
   line-height: 1;
 }
@@ -65,8 +60,6 @@
   color: var(--ink);
 }
 
-/* Про гурт */
-
 .about {
   display: grid;
   grid-template-columns: 5fr 6fr;
@@ -110,8 +103,6 @@
   color: var(--ink-soft);
   font-weight: 500;
 }
-
-/* Тихо й гучно */
 
 .dynamics {
   display: grid;
@@ -165,8 +156,6 @@
   font-weight: 800;
 }
 
-/* Альбоми */
-
 .albums {
   padding-top: var(--gap-section);
 }
@@ -202,8 +191,6 @@
 .album-year {
   color: var(--ink-soft);
 }
-
-/* Записи концертів */
 
 .live {
   padding-block: var(--gap-section);
@@ -255,7 +242,6 @@
   line-height: 1;
 }
 
-/* трикутник «грати» */
 .duration::before {
   width: 0.75rem;
   height: 0.9rem;
