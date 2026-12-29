@@ -63,3 +63,23 @@
   border-radius: 12px;
   background: var(--fog-deep);
 }
+
+@media (max-width: 70rem) {
+  .album {
+    grid-template-columns: minmax(0, 14rem) minmax(0, 1fr);
+  }
+
+  .album iframe {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 40rem) {
+  .album {
+    grid-template-columns: 1fr;
+  }
+
+  .album img {
+    max-width: 14rem;
+  }
+}
