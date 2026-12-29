@@ -203,6 +203,84 @@
   color: var(--ink-soft);
 }
 
+/* Записи концертів */
+
+.live {
+  padding-top: var(--gap-section);
+}
+
+.live h2 {
+  margin-bottom: 1rem;
+}
+
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem 1.25rem;
+  margin-top: 2.5rem;
+}
+
+.video-grid a {
+  display: block;
+  text-decoration: none;
+}
+
+.video-still {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.video-still img {
+  width: 100%;
+  transition: transform 0.35s ease-out;
+}
+
+.video-grid a:hover img {
+  transform: scale(1.04);
+}
+
+.duration {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.55rem 0.9rem;
+  background: var(--ink);
+  color: var(--fog-light);
+  font-weight: 600;
+  line-height: 1;
+}
+
+/* трикутник «грати» */
+.duration::before {
+  width: 0.75rem;
+  height: 0.9rem;
+  background: currentColor;
+  clip-path: polygon(0 0, 100% 50%, 0 100%);
+  content: "";
+}
+
+.video-grid a:hover .duration {
+  background: var(--accent);
+}
+
+.video-title {
+  display: block;
+  margin-block: 0.9rem 0.35rem;
+  font-family: var(--display);
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.video-grid p {
+  max-width: 40ch;
+}
+
 /* Концертні фото */
 
 .photos {
